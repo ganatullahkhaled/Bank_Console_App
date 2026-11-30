@@ -27,7 +27,7 @@ A simple console banking application written in **C# (.NET)**. It was built as a
 | Concept | Where |
 |---|---|
 | Enums | `AccountType`, `TransactionType` |
-| Struct and operator overloading | `Money` (`+`, `-`, `<`, `>`) |
+| Struct and operator overloading | `Money` (`+`, `-`, `<`, `>`,`>=`,`<=`) |
 | Fields, constants, static members | `Account` (`MinBalance`, `nextId`) |
 | Properties | `Account` (`Id`, `OwnerName`, `Balance`) |
 | Constructors and constructor chaining | `Account` (`this(...)`) |
@@ -73,7 +73,6 @@ dotnet run
 
 ## Possible Improvements
 
-- Use `Money` instead of `decimal` for balances
 - Save accounts to a file (JSON)
 - Add unit tests
 - Replace the fixed-size array with a database
